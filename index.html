@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja" translate="no" class="notranslate">
+<head>
+<meta charset="UTF-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>学習メニュー</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+Sinhala:wght@400;600&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#EEF1F0; --surface:#FFFFFF; --surface-2:#F5F7F6; --ink:#18212B; --muted:#56626D; --line:#D3DAD7;
+  --accent:#2A4A8D; --accent-soft:#E3EAF8; --ok:#1D7451; --ok-soft:#DDF1E7;
+  --f-title:"Klee One","Hiragino Mincho ProN","Yu Mincho",serif;
+  --f-body:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  --f-si:"Noto Sans Sinhala","Iskoola Pota","Nirmala UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --bg:#10151A; --surface:#182027; --surface-2:#1E2830; --ink:#E7ECEF; --muted:#9CA8B2; --line:#2E3A44;
+    --accent:#8DAEF2; --accent-soft:#1F2B45; --ok:#62CDA0; --ok-soft:#17372B;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.7;
+  padding:max(18px, env(safe-area-inset-top,0px)) max(16px, env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 40px) max(16px, env(safe-area-inset-left,0px))}
+.app{max-width:600px;margin-inline:auto;display:grid;gap:18px}
+h1,h2,p{margin:0}
+ruby rt{font-size:.55em;font-weight:500;color:var(--muted)}
+header h1{font-family:var(--f-title);font-weight:600;font-size:1.7rem;line-height:2}
+header p{color:var(--muted);font-size:.9375rem;line-height:2}
+.si{font-family:var(--f-si)}
+section{display:grid;gap:10px}
+section h2{font-size:1.0625rem;font-weight:700;line-height:2;padding-left:10px;border-left:4px solid var(--accent)}
+section h2 .si{display:block;font-size:.8125rem;font-weight:400;color:var(--muted);line-height:1.6}
+a.app-link{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-radius:16px;background:var(--surface);border:1.5px solid var(--line);color:inherit;text-decoration:none;min-height:76px}
+a.app-link:hover{border-color:var(--accent)}
+a.app-link:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ic{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:var(--accent-soft);color:var(--accent);font-family:var(--f-title);font-weight:600;font-size:1.5rem;line-height:1}
+.tx{display:grid;gap:2px;min-width:0}
+.tx b{font-size:1.0625rem;line-height:1.9}
+.tx span{font-size:.8125rem;color:var(--muted);line-height:1.8}
+.tx .si{font-size:.8125rem;line-height:1.6}
+.go{color:var(--muted);font-size:1.25rem}
+.new{display:inline-block;margin-left:6px;padding:0 8px;border-radius:999px;background:var(--ok-soft);color:var(--ok);font-size:.75rem;font-weight:700;vertical-align:middle;line-height:1.7}
+.tip{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:.875rem;color:var(--muted);line-height:2}
+.upd{font-size:.75rem;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1><ruby>学習<rt>がくしゅう</rt></ruby>メニュー</h1>
+    <p>日本語と<ruby>介護<rt>かいご</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>のページです。<br><span class="si" lang="si">ජපන් භාෂාව සහ සාත්තු සේවය ඉගෙනීමේ පිටු</span></p>
+  </header>
+
+  <section>
+    <h2><ruby>日本語能力試験<rt>にほんごのうりょくしけん</rt></ruby> N3<span class="si" lang="si">ජපන් භාෂා ප්‍රවීණතා විභාගය N3</span></h2>
+    <a class="app-link" href="https://fuji3en.github.io/kaigo-n3-kanjichoh/shindan01.html">
+      <span class="ic" aria-hidden="true">診</span>
+      <span class="tx"><b><ruby>診断<rt>しんだん</rt></ruby>テスト <ruby>第<rt>だい</rt></ruby>1<ruby>回<rt>かい</rt></ruby><span class="new">NEW</span></b>
+        <span><ruby>本番<rt>ほんばん</rt></ruby>と同じ形の58問。<ruby>結果<rt>けっか</rt></ruby>を先生に送ります。</span>
+        <span class="si" lang="si">විභාග ආකෘතියේ ප්‍රශ්න 58ක පරීක්ෂණය</span></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+    <a class="app-link" href="https://fuji3en.github.io/kaigo-n3-kanjichoh/">
+      <span class="ic" aria-hidden="true">漢</span>
+      <span class="tx"><b><ruby>介護<rt>かいご</rt></ruby>N3<ruby>漢字帳<rt>かんじちょう</rt></ruby></b>
+        <span><ruby>介護<rt>かいご</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>で使うN3の<ruby>漢字<rt>かんじ</rt></ruby>。</span>
+        <span class="si" lang="si">සාත්තු සේවයේදී භාවිතා වන N3 කන්ජි</span></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+    <a class="app-link" href="https://fuji3en.github.io/kaigo-n3-kanjichoh/goi.html">
+      <span class="ic" aria-hidden="true">語</span>
+      <span class="tx"><b>N3 <ruby>文字<rt>もじ</rt></ruby>・<ruby>語彙<rt>ごい</rt></ruby> <ruby>問題帳<rt>もんだいちょう</rt></ruby><span class="new">NEW</span></b>
+        <span><ruby>読<rt>よ</rt></ruby>み・<ruby>表記<rt>ひょうき</rt></ruby>・<ruby>言葉<rt>ことば</rt></ruby>の<ruby>意味<rt>いみ</rt></ruby>の4<ruby>択<rt>たく</rt></ruby><ruby>問題<rt>もんだい</rt></ruby>。</span>
+        <span class="si" lang="si">අක්ෂර සහ වචන මාලාව – විකල්ප 4ක ප්‍රශ්න</span></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+    <a class="app-link" href="https://fuji3en.github.io/kaigo-n3-kanjichoh/bunpoh.html">
+      <span class="ic" aria-hidden="true">文</span>
+      <span class="tx"><b><ruby>介護<rt>かいご</rt></ruby>N3<ruby>文法<rt>ぶんぽう</rt></ruby>・★<ruby>並<rt>なら</rt></ruby>べ<ruby>替<rt>か</rt></ruby>え</b>
+        <span><ruby>文法<rt>ぶんぽう</rt></ruby>と★の<ruby>並<rt>なら</rt></ruby>べ<ruby>替<rt>か</rt></ruby>え<ruby>問題<rt>もんだい</rt></ruby>。</span>
+        <span class="si" lang="si">ව්‍යාකරණ සහ ★ අනුපිළිවෙළ ප්‍රශ්න</span></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+  </section>
+
+  <section>
+    <h2><ruby>介護福祉士<rt>かいごふくしし</rt></ruby><ruby>国家試験<rt>こっかしけん</rt></ruby><span class="si" lang="si">සාත්තු සේවා විශේෂඥ ජාතික විභාගය</span></h2>
+    <a class="app-link" href="https://fuji3en.github.io/kaigo-yougo/">
+      <span class="ic" aria-hidden="true">用</span>
+      <span class="tx"><b><ruby>専門用語帳<rt>せんもんようごちょう</rt></ruby></b>
+        <span><ruby>試験<rt>しけん</rt></ruby>に出る<ruby>介護<rt>かいご</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>を<ruby>毎日<rt>まいにち</rt></ruby><ruby>覚<rt>おぼ</rt></ruby>える。</span>
+        <span class="si" lang="si">විභාගයට එන සාත්තු සේවා වචන දිනපතා මතක තබා ගැනීම</span></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+    <a class="app-link" href="https://fuji3en.github.io/kaigo-yougo/youten.html">
+      <span class="ic" aria-hidden="true">要</span>
+      <span class="tx"><b><ruby>合格<rt>ごうかく</rt></ruby>のための<ruby>要点<rt>ようてん</rt></ruby>まとめ</b>
+        <span><ruby>科目<rt>かもく</rt></ruby>ごとの<ruby>大事<rt>だいじ</rt></ruby>なポイント（ふりがな<ruby>付<rt>つ</rt></ruby>き）。</span>
+        <span class="si" lang="si">විෂය අනුව වැදගත් කරුණු සාරාංශය</span></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+  </section>
+
+  <p class="tip">このページをスマホの<ruby>ホーム画面<rt>ほーむがめん</rt></ruby>に<ruby>追加<rt>ついか</rt></ruby>すると、すぐに<ruby>開<rt>ひら</rt></ruby>けます。<br>
+    <span class="si" lang="si">මෙම පිටුව දුරකථනයේ මුල් තිරයට එක් කළොත් ඉක්මනින් විවෘත කළ හැක.</span></p>
+  <p class="upd"><ruby>更新日<rt>こうしんび</rt></ruby>：2026年12月17日</p>
+</div>
+</body>
+</html>
